@@ -1,91 +1,109 @@
-# ✦ AURA — AI Life Companion
+# 🌟 AURA – Personal AI Companion
 
-> The AI assistant that actually knows you, remembers you, and adapts to how you feel.
+AURA is a multi-mode AI assistant designed to help users with **career growth, studying, productivity and life planning** — all in one place.
 
----
-
-## 🚀 Quick Start (3 Steps)
-
-### Step 1 — Get Your API Key
-1. Go to [console.anthropic.com](https://console.anthropic.com)
-2. Sign up / log in → API Keys → **Create Key**
-3. Copy your key
-
-### Step 2 — Add Your API Key
-Open `ai.js` and replace the placeholder:
-```js
-API_KEY: 'YOUR_ANTHROPIC_API_KEY_HERE',
-//        ↑ paste your key here
-```
-
-### Step 3 — Run the App
-1. Open the `aura-ai` folder in VS Code
-2. Install the **Live Server** extension (if not installed)
-3. Right-click `index.html` → **"Open with Live Server"**
-4. App opens at `http://127.0.0.1:5500`
-
-> ⚠️ Must use Live Server — opening index.html directly won't work due to module loading
+Unlike traditional AI chatbots, AURA is **personalized, proactive and goal-driven**. It remembers your goals, tracks your tasks and adapts its behaviour based on the mode you choose.
 
 ---
 
-## 📁 File Structure
+## 🚀 Problem
 
-```
-aura-ai/
-├── index.html              ← App entry point
-├── style.css               ← All styling
-├── memory.js               ← localStorage persistence
-├── ai.js                   ← Anthropic API calls + personalization
-├── app.js                  ← Main controller
-├── components/
-│   ├── onboarding.js       ← First-time profile setup
-│   ├── moodcheck.js        ← Daily mood check-in
-│   └── actions.js          ← Action item tracker
-└── modes/
-    ├── fitness.js           ← Fitness Coach
-    ├── career.js            ← Career Mentor
-    ├── study.js             ← Study Partner
-    ├── life.js              ← Life Manager
-    ├── relationship.js      ← Relationship Coach
-    └── clarity.js           ← Mental Clarity
-```
+Current AI assistants are:
+- Generic and not personalized  
+- Reactive instead of proactive  
+- Session-based (they forget progress)  
+- Not designed to help with real life goals  
+
+Students and young professionals need **one assistant that understands their life**.
 
 ---
 
-## 🧠 How Each Problem Is Solved
+## 💡 Solution
 
-| Problem | Solution |
-|---|---|
-| **Reactive** | Proactive daily check-in greeting after first day |
-| **Generic** | 5-field onboarding profile injected into every AI prompt |
-| **Session-based** | localStorage saves chat history (30 msgs/mode), profile, mood log |
-| **Not action-oriented** | AI prompted to output `**Action:**` items, auto-extracted + tracked |
-| **Not emotionally aware** | Daily mood check, score 1-5, tone guide injected into system prompt |
-| **Not personalized** | Name, goal, personality, challenge used in every single response |
+AURA is a **multi-modal AI companion** that combines multiple assistants into one platform:
 
----
+- 📚 Study Partner  
+- 💼 Career Mentor  
+- 🗂️ Life Manager  
+- 💪 Fitness Coach *(planned)*  
+- 💖 Relationship Coach *(planned)*  
+- 🧠 Mental Clarity Buddy *(planned)*  
 
-## 🔒 Privacy
-
-All data is stored locally in your browser via `localStorage`.
-Nothing is sent to any server except your chat messages to the Anthropic API.
-
-To clear all data: click your avatar (top right) → **Reset Profile**
+Users can switch modes depending on what help they need.
 
 ---
 
-## 🛠 Customization Tips
+## ✨ Core Features (MVP)
 
-**Add a new mode:**
-1. Create `modes/yourmode.js` with the same structure as any existing mode file
-2. Add `<script src="modes/yourmode.js"></script>` to `index.html`
-3. Add an entry to `MODES_CONFIG` in `app.js`
+### 🧠 Mode-Based AI Personality
+Switch between different assistant modes:
+- **Study Mode** – schedules, explanations, revision plans  
+- **Career Mode** – projects, resumes, interview prep  
+- **Life Manager Mode** – daily planning & productivity  
 
-**Change the AI model:**
-In `ai.js`, change:
-```js
-MODEL: 'claude-sonnet-4-20250514',
-```
+Each mode uses a different AI prompt and behaviour.
 
-**Adjust memory length:**
-In `memory.js`, `saveChatHistory()` — change `.slice(-30)` to your preferred number.
+---
+
+### 💬 Smart Chat Interface
+Chat with an AI that:
+- Knows your goals and skills  
+- Gives personalized advice  
+- Converts conversations into actions  
+
+---
+
+### ✅ Task Manager
+Save AI suggestions as tasks.
+
+**Examples**
+- Build React portfolio  
+- Revise DSA graphs  
+- Apply to internships  
+
+---
+
+### 🎯 Goal Tracker
+Track long-term goals and progress.
+
+**Examples**
+- Get a frontend internship  
+- Finish DSA preparation  
+- Build portfolio projects  
+
+---
+
+### 🧠 Long-Term Memory
+AURA remembers:
+- Skills  
+- Interests  
+- Goals  
+- Tasks  
+- Preferences  
+
+This enables **context-aware guidance** instead of generic responses.
+
+---
+
+## 🛠️ Tech Stack
+
+**Frontend**
+- Next.js (React)
+- Tailwind CSS
+
+**Backend**
+- Node.js
+- Express.js
+
+**Database**
+- MongoDB
+
+**AI**
+- OpenAI API
+
+**Authentication**
+- Firebase Auth
+
+---
+
+
